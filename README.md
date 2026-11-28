@@ -3,7 +3,7 @@
 
 ## Author
 Essam Jaradat (עיסאם גראדאת)
-Individual submission approved by the instructor.
+This assignment was completed individually.
 
 ## Project Description
 This project solves three course scheduling problems:
