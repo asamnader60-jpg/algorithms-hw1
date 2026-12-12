@@ -49,7 +49,7 @@ g++ -std=c++17 -Wall -Wextra tests.cpp Algorithms.cpp -o tests
 
 Test results:
 - 8 test cases passed.
-- 331 assertions passed.
+- 355 assertions passed.
 - 0 failures.
 
 ## Input and Output Verification
